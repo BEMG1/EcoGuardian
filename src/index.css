@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  
+  --color-green-400: #4ade80;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+  
+  --color-sky-400: #38bdf8;
+  --color-sky-500: #0ea5e9;
+  
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+
+  --color-aqi-good: #10b981;
+  --color-aqi-moderate: #f59e0b;
+  --color-aqi-unhealthy: #ef4444;
+  --color-aqi-hazardous: #7c3aed;
+}
+
+@layer base {
+  body {
+    @apply m-0 overflow-hidden font-sans bg-slate-900 text-white select-none;
+  }
+}
